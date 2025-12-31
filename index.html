@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Khezia Kate L. Andrade | Creative E-Portfolio</title><style>
+:root{
+    --bg:#0b1020;          /* deep midnight */
+    --card:#0f172a;
+    --accent:#a855f7;     /* violet */
+    --accent2:#22d3ee;    /* cyan */
+    --text:#e5e7eb;
+    --muted:#94a3b8;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:radial-gradient(circle at top right, #1e1b4b, var(--bg));
+    color:var(--text);
+}
+
+/* ANIMATED GLOW SHAPES */
+.glow{
+    position:fixed;
+    width:320px;
+    height:320px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    filter:blur(130px);
+    opacity:0.3;
+    animation: drift 14s infinite alternate;
+    z-index:-1;
+}
+.glow.one{top:-100px;right:-80px;}
+.glow.two{bottom:-120px;left:-90px;animation-delay:6s;}
+
+@keyframes drift{
+    from{transform:translateY(0) translateX(0);} 
+    to{transform:translateY(80px) translateX(60px);} 
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+}
+
+.hero-card{
+    background:linear-gradient(135deg,#020617,#020617) padding-box,
+               linear-gradient(135deg,var(--accent),var(--accent2)) border-box;
+    border:2px solid transparent;
+    padding:70px 65px;
+    border-radius:42px;
+    box-shadow:0 45px 90px rgba(0,0,0,0.65);
+    animation: popIn 1.2s ease;
+}
+
+@keyframes popIn{
+    from{opacity:0;transform:scale(0.9);} 
+    to{opacity:1;transform:scale(1);} 
+}
+
+.hero h1{
+    font-size:52px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+    color:var(--muted);
+}
+
+/* SECTIONS */
+section{
+    max-width:1100px;
+    margin:100px auto;
+    padding:0 25px;
+}
+
+section h2{
+    font-size:34px;
+    margin-bottom:30px;
+}
+section h2::after{
+    content:"";
+    width:70px;
+    height:4px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:block;
+    margin-top:12px;
+    border-radius:10px;
+}
+
+/* GLASS CARDS */
+.card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(16px);
+    border:1px solid rgba(255,255,255,0.12);
+    padding:36px;
+    border-radius:32px;
+    box-shadow:0 30px 70px rgba(0,0,0,0.55);
+    transition:all 0.45s ease;
+}
+.card:hover{
+    transform:translateY(-18px) rotate(-0.5deg);
+    box-shadow:0 45px 100px rgba(168,85,247,0.35);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:38px;
+}
+
+/* PROFILE */
+.profile{
+    display:grid;
+    grid-template-columns:230px 1fr;
+    gap:45px;
+}
+
+.avatar{
+    width:230px;
+    height:230px;
+    border-radius:35px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:58px;
+    font-weight:700;
+    box-shadow:0 35px 80px rgba(34,211,238,0.45);
+}
+
+/* SKILLS */
+.skill{
+    margin-bottom:20px;
+}
+.skill span{
+    display:block;
+    height:14px;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    border-radius:20px;
+    width:0;
+    animation:fill 2s forwards;
+}
+@keyframes fill{
+    to{width:var(--level);} 
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:55px 20px;
+    color:var(--muted);
+}
+</style></head>
+<body><div class="glow one"></div>
+<div class="glow two"></div><!-- HERO --><div class="hero">
+    <div class="hero-card">
+        <h1>Khezia Kate L. Andrade</h1>
+        <p>Student • Creative Learner • Future Professional</p>
+    </div>
+</div><!-- ABOUT --><section>
+    <h2>About Me</h2>
+    <div class="card profile">
+        <div class="avatar">KA</div>
+        <p>
+            I am Khezia Kate L. Andrade, a computer science student a dedicated and creative student who values
+            learning, self-growth, and innovation. This portfolio highlights my
+            academic background, skills, and experiences that shape my goals.
+        </p>
+    </div>
+</section><!-- SKILLS --><section>
+    <h2>Skills</h2>
+    <div class="card">
+        <div class="skill" style="--level:88%"><span></span></div>
+        <div class="skill" style="--level:78%"><span></span></div>
+        <div class="skill" style="--level:68%"><span></span></div>
+        <p>Communication • Teamwork • Creativity • Time Management</p>
+    </div>
+</section><!-- PROJECTS --><section>
+    <h2>Projects & Experiences</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Academic Projects</h3>
+            <p>Completed reports, presentations, and collaborative learning tasks.</p>
+            <p><strong>Skills:</strong> Research, Writing, Collaboration</p>
+        </div>
+        <div class="card">
+            <h3>Creative Portfolio</h3>
+            <p>Designed a visually engaging portfolio with animations and effects.</p>
+            <p><strong>Skills:</strong> HTML, CSS, UI Design</p>
+        </div>
+    </div>
+</section><!-- GOALS --><section>
+    <h2>Career Goals</h2>
+    <div class="card">
+        <p>
+            My goal is to continue developing my skills and become a confident,
+            innovative professional who contributes positively to society.
+        </p>
+    </div>
+</section><footer>
+    Khezia Kate L. Andrade • Creative Motion Portfolio
+</footer></body>
+</html>
